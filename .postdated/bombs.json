@@ -34,6 +34,16 @@
           "startLine": 9
         }
       }
+    },
+    {
+      "ruleId": "time-bomb",
+      "primaryLocation": {
+        "message": "Time bomb: fails from 2028-01-01T00:00:00Z (1 test). Postdated bomb bf080ac",
+        "filePath": "src/card.js",
+        "textRange": {
+          "startLine": 21
+        }
+      }
     }
   ]
 }
