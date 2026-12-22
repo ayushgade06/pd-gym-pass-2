@@ -1,4 +1,29 @@
 {
-  "rules": [],
-  "issues": []
+  "rules": [
+    {
+      "id": "time-bomb",
+      "name": "Time bomb",
+      "description": "A test that passes today fails from a fixed instant in the future. Found by Postdated.",
+      "engineId": "postdated",
+      "cleanCodeAttribute": "LOGICAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "ruleId": "time-bomb",
+      "primaryLocation": {
+        "message": "Time bomb: fails from 2027-01-01T00:00:00Z (1 test). Postdated bomb bdfb953",
+        "filePath": "src/card.js",
+        "textRange": {
+          "startLine": 21
+        }
+      }
+    }
+  ]
 }
