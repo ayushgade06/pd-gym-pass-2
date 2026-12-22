@@ -24,6 +24,16 @@
           "startLine": 21
         }
       }
+    },
+    {
+      "ruleId": "time-bomb",
+      "primaryLocation": {
+        "message": "Time bomb: fails from 2027-03-01T00:00:00Z (1 test). Postdated bomb bc67cf6",
+        "filePath": "src/renew.js",
+        "textRange": {
+          "startLine": 9
+        }
+      }
     }
   ]
 }
