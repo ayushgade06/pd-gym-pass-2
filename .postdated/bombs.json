@@ -44,6 +44,16 @@
           "startLine": 9
         }
       }
+    },
+    {
+      "ruleId": "time-bomb",
+      "primaryLocation": {
+        "message": "Time bomb: fails from 2027-03-14T09:30:00Z (1 test). Postdated bomb bdeb118",
+        "filePath": "test/pass.test.js",
+        "textRange": {
+          "startLine": 7
+        }
+      }
     }
   ]
 }
